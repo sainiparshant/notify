@@ -1,0 +1,20 @@
+{
+  "name": "notify",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.5",
+    "express": "^5.2.1",
+    "india-pincode-search": "^1.0.2",
+    "mongoose": "^9.1.6",
+    "nodemon": "^3.1.11",
+    "postalcodes-india": "^1.1.3"
+  }
+}
